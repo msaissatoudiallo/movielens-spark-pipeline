@@ -1,0 +1,2 @@
+Sans broadcast : 1.757 s
+Avec broadcast : 0.694 s

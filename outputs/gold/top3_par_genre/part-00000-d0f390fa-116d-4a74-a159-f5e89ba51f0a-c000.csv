@@ -1,0 +1,58 @@
+genre,rang,title,note_moyenne,nb_votes
+Action,1,Logan (2017),4.28,25
+Action,2,Fight Club (1999),4.27,218
+Action,3,"Dark Knight, The (2008)",4.24,149
+Adventure,1,Lawrence of Arabia (1962),4.3,45
+Adventure,2,"Princess Bride, The (1987)",4.23,142
+Adventure,3,Star Wars: Episode IV - A New Hope (1977),4.23,251
+Animation,1,Spirited Away (Sen to Chihiro no kamikakushi) (2001),4.16,87
+Animation,2,Ghost in the Shell (Kôkaku kidôtai) (1995),4.15,27
+Animation,3,Toy Story 3 (2010),4.11,55
+Children,1,Toy Story 3 (2010),4.11,55
+Children,2,"Grand Day Out with Wallace and Gromit, A (1989)",4.09,28
+Children,3,WALL·E (2008),4.06,104
+Comedy,1,"Philadelphia Story, The (1940)",4.31,29
+Comedy,2,Harold and Maude (1971),4.29,26
+Comedy,3,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964),4.27,97
+Crime,1,"Shawshank Redemption, The (1994)",4.43,317
+Crime,2,"Godfather, The (1972)",4.29,192
+Crime,3,Fight Club (1999),4.27,218
+Documentary,1,Hoop Dreams (1994),4.29,29
+Documentary,2,Roger & Me (1989),3.84,31
+Documentary,3,Bowling for Columbine (2002),3.78,58
+Drama,1,"Streetcar Named Desire, A (1951)",4.48,20
+Drama,2,"Shawshank Redemption, The (1994)",4.43,317
+Drama,3,Sunset Blvd. (a.k.a. Sunset Boulevard) (1950),4.33,27
+Fantasy,1,"Princess Bride, The (1987)",4.23,142
+Fantasy,2,Brazil (1985),4.18,59
+Fantasy,3,Monty Python and the Holy Grail (1975),4.16,136
+Film-Noir,1,Sunset Blvd. (a.k.a. Sunset Boulevard) (1950),4.33,27
+Film-Noir,2,Notorious (1946),4.25,20
+Film-Noir,3,Miller's Crossing (1990),4.23,20
+Horror,1,Rosemary's Baby (1968),4.17,32
+Horror,2,"Silence of the Lambs, The (1991)",4.16,279
+Horror,3,"Shining, The (1980)",4.08,109
+IMAX,1,"Dark Knight, The (2008)",4.24,149
+IMAX,2,Toy Story 3 (2010),4.11,55
+IMAX,3,Inception (2010),4.07,143
+Musical,1,Singin' in the Rain (1952),4.07,47
+Musical,2,My Fair Lady (1964),4.04,35
+Musical,3,Dancer in the Dark (2000),3.98,20
+Mystery,1,Rear Window (1954),4.26,84
+Mystery,2,"Usual Suspects, The (1995)",4.24,204
+Mystery,3,"Third Man, The (1949)",4.23,24
+Romance,1,Sunset Blvd. (a.k.a. Sunset Boulevard) (1950),4.33,27
+Romance,2,"Philadelphia Story, The (1940)",4.31,29
+Romance,3,Harold and Maude (1971),4.29,26
+Sci-Fi,1,Logan (2017),4.28,25
+Sci-Fi,2,Star Wars: Episode IV - A New Hope (1977),4.23,251
+Sci-Fi,3,Star Wars: Episode V - The Empire Strikes Back (1980),4.22,211
+Thriller,1,Fight Club (1999),4.27,218
+Thriller,2,Rear Window (1954),4.26,84
+Thriller,3,"Manchurian Candidate, The (1962)",4.25,30
+War,1,Lawrence of Arabia (1962),4.3,45
+War,2,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964),4.27,97
+War,3,"Manchurian Candidate, The (1962)",4.25,30
+Western,1,For a Few Dollars More (Per qualche dollaro in più) (1965),4.15,33
+Western,2,Little Big Man (1970),4.15,24
+Western,3,"Good, the Bad and the Ugly, The (Buono, il brutto, il cattivo, Il) (1966)",4.15,72

@@ -1,0 +1,18 @@
+# Environnement virtuel Python
+env/
+
+# Données brutes (le sujet demande de NE PAS déposer le brut, section 6)
+data/ml-latest-small/
+data/*.zip
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# NOTE : outputs/silver/ et outputs/gold/ sont volontairement INCLUS dans le repo,
+# comme demandé par l'énoncé (section 6 - Livrables) : "la couche silver en Parquet
+# et les fichiers de synthèse des analyses (petits fichiers, pas le brut)".
