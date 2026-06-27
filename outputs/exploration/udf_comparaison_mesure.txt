@@ -1,0 +1,4 @@
+methode	temps_par_passe	moyenne
+natif	[0.282, 0.188, 0.21]	moyenne=0.227
+udf	[0.243, 0.174, 0.158]	moyenne=0.192
+pandas_udf	[0.172, 0.18, 0.16]	moyenne=0.171
